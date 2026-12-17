@@ -1,0 +1,153 @@
+Bai_01
+Dữ liệu: '10 250'
+Kết quả: Nhap so gallon va so dam: So dam/gallon: 25.00
+Đánh giá: ĐẠT
+
+Bai_02
+Dữ liệu: '2 3 4'
+Kết quả: Nhap so ve hang A, B, C: Doanh thu: $102.00
+Đánh giá: ĐẠT
+
+Bai_03
+Dữ liệu: '7 8 9 10 6'
+Kết quả: Nhap 5 diem: Diem trung binh: 8.0
+Đánh giá: ĐẠT
+
+Bai_04
+Dữ liệu: 'June 6 July 7 August 8'
+Kết quả: Nhap ten va luong mua cua 3 thang: Luong mua trung binh cua June, July va August: 7.00 inches
+Đánh giá: ĐẠT
+
+Bai_05
+Dữ liệu: '8 12'
+Kết quả: Nhap so nam va so nu: Nam: 40.00%
+Nu: 60.00%
+Đánh giá: ĐẠT
+
+Bai_06
+Dữ liệu: '96'
+Kết quả: Nhap so banh: Duong: 3.00 coc
+Bo: 2.00 coc
+Bot: 5.50 coc
+Đánh giá: ĐẠT
+
+Bai_07
+Dữ liệu: 'Phim hay\n10 5'
+Kết quả: Nhap ten phim: Nhap so ve nguoi lon va tre em: Phim: Phim hay
+Doanh thu: $130.00
+Rap: $26.00
+Nha phan phoi: $104.00
+Đánh giá: ĐẠT
+
+Bai_08
+Dữ liệu: '50 175'
+Kết quả: Nhap trong luong pallet rong va pallet co hang: So vat dung: 10.00
+Đánh giá: ĐẠT
+
+Bai_09
+Dữ liệu: '3'
+Kết quả: Nhap so banh da an: Calories: 300.00
+Đánh giá: ĐẠT
+
+Bai_10
+Dữ liệu: '100000'
+Kết quả: Nhap chi phi thay the: Bao hiem toi thieu: $80000.00
+Đánh giá: ĐẠT
+
+Bai_11
+Dữ liệu: '100 200 300 40 50 60'
+Kết quả: Nhap 6 chi phi: vay, bao hiem, xang, dau, lop, bao duong: Chi phi thang: 750.00
+Chi phi nam: 9000.00
+Đánh giá: ĐẠT
+
+Bai_12
+Dữ liệu: '100'
+Kết quả: Nhap do C: Fahrenheit: 212.00
+Đánh giá: ĐẠT
+
+Bai_13
+Dữ liệu: '100'
+Kết quả: Nhap so USD: Yen: 9893.00
+Euro: 74.00
+Đánh giá: ĐẠT
+
+Bai_14
+Dữ liệu: 'June 2024 1060'
+Kết quả: Nhap thang, nam, tong thu: June/2024
+Doanh thu: $1000.00
+Thue bang: $40.00
+Thue quan: $20.00
+Tong thue: $60.00
+Đánh giá: ĐẠT
+
+Bai_15
+Dữ liệu: '10000'
+Kết quả: Nhap gia tri thuc: Gia tri danh gia: $6000.00
+Thue: $45.00
+Đánh giá: ĐẠT
+
+Bai_16
+Dữ liệu: '158000 2.64'
+Kết quả: Nhap gia tri thuc va thue tren moi 100 USD: Gia tri chiu thue: $89800.00
+Thue nam: $2370.72
+Moi quy: $592.68
+Đánh giá: ĐẠT
+
+Bai_17
+Dữ liệu: ''
+Kết quả: 911
++ 774
+-----
+Nhan Enter de xem dap an...Dap an: 1685
+Đánh giá: ĐẠT
+
+Bai_18
+Dữ liệu: '1000 4 4'
+Kết quả: Nhap tien goc, lai suat nam (%) va so lan ghep lai: Tien goc: $1000.00
+Lai: $40.60
+So du: $1040.60
+Đánh giá: ĐẠT
+
+Bai_19
+Dữ liệu: '1200 0 12'
+Kết quả: Nhap khoan vay, lai suat nam (%) va so ky: Moi thang: $100.00
+Tong tra: $1200.00
+Tong lai: $0.00
+Đánh giá: ĐẠT
+
+Bai_20
+Dữ liệu: '12'
+Kết quả: Nhap duong kinh pizza: So mieng: 8.0
+Đánh giá: ĐẠT
+
+Bai_21
+Dữ liệu: '10 12'
+Kết quả: Nhap so nguoi va duong kinh pizza: So pizza can mua: 5.00
+Đánh giá: ĐẠT
+
+Bai_22
+Dữ liệu: '0'
+Kết quả: Nhap goc (radian): Sin: 0.0000
+Cos: 1.0000
+Tan: 0.0000
+Đánh giá: ĐẠT
+
+Bai_23
+Dữ liệu: ''
+Kết quả: Tien mua: $45500.00
+Hoa hong mua: $910.00
+Tien ban: $56900.00
+Hoa hong ban: $1138.00
+Loi nhuan: $9352.00
+Đánh giá: ĐẠT
+
+Bai_24
+Dữ liệu: '100 5 3'
+Kết quả: Nhap chieu dai hang, khoang trong moi dau, khoang cach cay: So cay nho: 30.00
+Đánh giá: ĐẠT
+
+Bai_25
+Dữ liệu: 'An\n20\nHa Noi\nDai Nam\nCNTT\nmeo\nMi'
+Kết quả: Nhap ten, tuoi, thanh pho, truong, nganh, loai vat, ten thu (moi dong mot muc):
+An, 20 tuoi, song tai Ha Noi, hoc nganh CNTT tai Dai Nam. An co mot con meo ten Mi.
+Đánh giá: ĐẠT
